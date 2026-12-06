@@ -1,0 +1,93 @@
+{
+  "versao": 1,
+  "poco": "N1",
+  "arquivo": "testdata/gfz.dlis",
+  "gerado_em": "2026-11-25T12:34:15.314816622-03:00",
+  "segundos": 0.58,
+  "topo_m": 7,
+  "base_m": 86.95,
+  "linhas": 15990,
+  "colunas": 180,
+  "nivel": 1,
+  "cor": "amarelo",
+  "veredito": "Aprovada com ressalvas",
+  "frase": "98,4% do poço com dado confiável. Usar com atenção: 5 trecho(s) para o geólogo conferir.",
+  "motivos": [
+    "3 item(ns) de severidade alta na varredura"
+  ],
+  "confiavel_pct": 98.36,
+  "regioes_lacuna": 188,
+  "restaurado_pct": 100,
+  "metodo": "Direcional",
+  "incerteza_media_pct": 0.48,
+  "itens_varredura": 55,
+  "itens_severidade_alta": 3,
+  "onde_olhar": [
+    {
+      "topo_m": 7,
+      "base_m": 10,
+      "tipo": 1,
+      "tipo_nome": "Sinal fraco",
+      "criterio": "Possível artefato de aquisição",
+      "severidade": 3,
+      "motivo": "Amplitude média 0.14 contra mediana do poço 0.56, em 3.0 m contínuos.",
+      "azimute_graus": -1,
+      "mergulho_graus": -1,
+      "orientacao": "Grande parte do intervalo tem amplitude muito baixa. Pode ser rocha alterada, cavidade, lama pesada ou ferramenta excêntrica. Conferir com cáliper e tempo de trânsito."
+    },
+    {
+      "topo_m": 10,
+      "base_m": 18,
+      "tipo": 7,
+      "tipo_nome": "Ferramenta descentralizada",
+      "criterio": "Possível artefato de aquisição",
+      "severidade": 2,
+      "motivo": "Variação azimutal de até 49% da média, padrão de 1 ciclo (ferramenta encostada em um lado), em 8.0 m.",
+      "azimute_graus": -1,
+      "mergulho_graus": -1,
+      "orientacao": "Faixas verticais claras e escuras que se repetem ao redor do poço (1 ou 2 ciclos) são a assinatura típica de ferramenta fora do centro. A amplitude fica enviesada por azimute; avaliar centralizadores e corrigir antes de interpretar."
+    },
+    {
+      "topo_m": 32,
+      "base_m": 33,
+      "tipo": 5,
+      "tipo_nome": "Feição planar",
+      "criterio": "Feição geológica",
+      "severidade": 2,
+      "motivo": "Traço escuro contínuo em 98% do perímetro (contraste 4.8 desvios); mergulho aparente 39° para 40° (diâmetro 122.3 mm).",
+      "azimute_graus": -1,
+      "mergulho_graus": 39.28,
+      "orientacao": "Traço senoidal contínuo de baixa amplitude: candidato a fratura, acamamento ou contato. Mergulho calculado com o diâmetro informado no arquivo."
+    },
+    {
+      "topo_m": 69,
+      "base_m": 70,
+      "tipo": 5,
+      "tipo_nome": "Feição planar",
+      "criterio": "Feição geológica",
+      "severidade": 2,
+      "motivo": "Traço escuro contínuo em 100% do perímetro (contraste 4.9 desvios); mergulho aparente 18° para 100° (diâmetro 122.3 mm).",
+      "azimute_graus": -1,
+      "mergulho_graus": 18.11,
+      "orientacao": "Traço senoidal contínuo de baixa amplitude: candidato a fratura, acamamento ou contato. Mergulho calculado com o diâmetro informado no arquivo."
+    },
+    {
+      "topo_m": 82,
+      "base_m": 83,
+      "tipo": 1,
+      "tipo_nome": "Sinal fraco",
+      "criterio": "Possível artefato de aquisição",
+      "severidade": 3,
+      "motivo": "Amplitude média 0.18 contra mediana do poço 0.56, em 1.0 m contínuos.",
+      "azimute_graus": -1,
+      "mergulho_graus": -1,
+      "orientacao": "Grande parte do intervalo tem amplitude muito baixa. Pode ser rocha alterada, cavidade, lama pesada ou ferramenta excêntrica. Conferir com cáliper e tempo de trânsito."
+    }
+  ],
+  "refazer": [],
+  "arquivos": {
+    "onde_olhar_csv": "/tmp/jc/out/N1_laudo_2026-11-25_12h34/onde-olhar.csv",
+    "pdf": "/tmp/jc/out/N1_laudo_2026-11-25_12h34/laudo.pdf",
+    "visao_geral_png": "/tmp/jc/out/N1_laudo_2026-11-25_12h34/visao-geral.png"
+  }
+}

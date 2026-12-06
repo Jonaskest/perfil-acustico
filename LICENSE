@@ -1,0 +1,17 @@
+Copyright (c) 2026 Jonas / Dust Code. All Rights Reserved.
+
+Este repositório público é disponibilizado exclusivamente como vitrine de
+portfólio, documentação técnica e avaliação por recrutadores e parceiros.
+
+- O código-fonte principal do aplicativo Perfil Acústico (em Go) é mantido em
+  repositório privado (Todos os Direitos Reservados).
+- O script utilitário `scripts/extract_waid_images.py` é disponibilizado para
+  fins de estudo e avaliação técnica. Uso comercial requer autorização prévia
+  por escrito do autor (contato.dustcode@gmail.com).
+
+---
+Atribuições obrigatórias de terceiros:
+- Base de dados WAID (Wellbore Acoustic Image Database), da Petrobras,
+  licenciada sob Creative Commons Attribution 4.0 International (CC BY 4.0):
+  https://github.com/petrobras/waid
+- Fonte tipográfica Nunito embutida no executável: SIL Open Font License 1.1.

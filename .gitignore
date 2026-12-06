@@ -1,0 +1,31 @@
+# Artefatos de build e binários (publicar via GitHub Releases)
+dist/
+build/
+*.exe
+*.tar.gz
+*.zip
+*.syso
+cmd/instalador/payload.zip
+perfilacustico
+perfil-ia
+sonda
+inspect
+
+# Datasets grandes e arquivos processados (baixar de github.com/petrobras/waid)
+waid/
+waid_processed/
+waid_images/
+*.npz
+*.gob
+
+# Dados de teste de licença não verificada
+testdata/gfz.dlis
+testdata/gfz-*.json
+
+# Python / ambiente / SO
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+.env
